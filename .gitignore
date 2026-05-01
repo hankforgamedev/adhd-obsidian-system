@@ -1,0 +1,11 @@
+# Obsidian workspace state (device-specific)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Personal relay folders (do not sync)
+fleeting/
+Shared/
+
+# Temp
+*.tmp
+.trash/
